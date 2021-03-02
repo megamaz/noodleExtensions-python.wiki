@@ -41,7 +41,8 @@ The wall type. (also accessible using `Obstacle.obstacle["_type"]`)
 ### _duration
 The amount of beats the wall lasts. (also accessible using `Obstacle.obstacle["_duration"]`)
 ### _width
-> Width is only accessible through `Obstacle.obstacle["_width"]`)\
+> Width is only accessible through `Obstacle.obstacle["_width"]`)
+<!---->
 How many tiles wide the wall is.
 ### _customData
 The wall's customData as a `dict`. (also accessible using `Obstacle.obstacle["_customData"]`)
