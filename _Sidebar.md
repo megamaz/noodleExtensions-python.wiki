@@ -1,5 +1,3 @@
 - [Home](Home)
-- [NoodleExtensions](NoodleExtensions)
 - [Installation](Installation)
-- [Editing](Editing)
-  - [Set-up](Set-up)
+- [NoodleExtensions](NoodleExtensions)
