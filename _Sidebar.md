@@ -1,7 +1,5 @@
-# Home
 - [Home](Home)
-# Installation
+- [NoodleExtensions](NoodleExtensions)
 - [Installation](Installation)
-# Editing
 - [Editing](Editing)
   - [Set-up](Set-up)
