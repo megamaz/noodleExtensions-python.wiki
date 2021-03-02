@@ -1,5 +1,5 @@
 If it doesn't link, it's a WIP. If you want to read it anywyas, Check the `pages` above.
-- [Home](PNEE-Docs)
+- [Home](Home)
 - [Installation](Installation)
 # Classes
 - NoodleExtensions
