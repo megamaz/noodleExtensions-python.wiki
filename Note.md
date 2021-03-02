@@ -1,4 +1,20 @@
-This is the Note class.
+This is the Note class. It is a simple data container for note objects.
+# Create Instance
+> The note does not need to exist inside the `level.dat` for the instance to exist.
+```py
+import noodleExtensions as NE
+
+note = NE.Note(
+    beat=1, # the beat of the note
+    index=1, # The left/right position of the note
+    layer=0, # the up/down position of the note
+    type=0, # the note type
+    cutDirection=0, # The cut direction of the note
+    # you can insert custom data as [property]=[data]
+    _track="NoteTrack",
+    _fake=False
+)
+```
 # Functions
 - [`fromDict`](#fromdict)
 # Variables
@@ -12,7 +28,7 @@ This is the Note class.
 - [`_customData`](_#customdata)
 # Usage
 ### fromDict
-Create a new Note object from a Note data dictionary.
+Create a new Note object from a Note data dictionary. `ClassMethod` - no instances are needed to use this.
 - **Parameters**: `data` (dict)
 ### note
 The note's `dict` data.
