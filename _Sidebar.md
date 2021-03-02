@@ -2,7 +2,6 @@ If it doesn't link, it's a WIP. If you want to read it anywyas, Check the `pages
 - [Home](Home)
 - [Installation](Installation)
 # Classes
-- NoodleExtensions
 - [Note](Note)
 - [Obstacle](Obstacle)
 - AssignTrackAnimation
@@ -10,6 +9,7 @@ If it doesn't link, it's a WIP. If you want to read it anywyas, Check the `pages
 - AssignTrackParent
 - AssignPlayerToTrack
 # NoodleExtensions Class
+- Class
 - updateDependencies
 - getNote
 - getWall
