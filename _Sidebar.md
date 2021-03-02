@@ -1,7 +1,6 @@
 If it doesn't link, it's a WIP. If you want to read it anywyas, Check the `pages` above.
 - [Home](Home)
 - [Installation](Installation)
-- [Quick Access](_Sidebar)
 # Data Containers
 - [Note](Note)
 - [Obstacle](Obstacle)
