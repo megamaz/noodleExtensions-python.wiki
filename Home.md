@@ -6,8 +6,6 @@ The Wiki is still a work in progress. This home page is hopefully going to help 
 - If NE can do it, so can the script!
 - As often as people are confused, this is ***NOT A COPY OF THE JS VERSION IN PYTHON!!*** If you'd rather use JS, I suggest you check out the [Demo Map](https://github.com/Aeroluna/NoodleExtensions/tree/master/Documentation/examples/documentationMap) on the NE GitHub.
 # Is the JS version or the Python version better?
-A: It's 100% up to your own choice and comfortability. If you'd rather go JS, do JS. Otherwise, do python. Just don't manually edit the json file :)\
+It's 100% up to your own choice and comfortability. If you'd rather go JS, do JS. Otherwise, do python. Just don't manually edit the json file :)
 # Is this just a copy of the JS version in python?
-A: No. This script is VERY different from the way the JS version works.\
-\
-Have your own question you want to ask me? That's fine, feel free to contact me at `megamaz#1020`
+No. This script is VERY different from the way the JS version works.
