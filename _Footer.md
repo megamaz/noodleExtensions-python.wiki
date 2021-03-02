@@ -1,1 +1,1 @@
-Does the footer just show up everywhere
+Remember to contact `megamaz#1020` if you have any questions
