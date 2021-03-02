@@ -1,1 +1,1 @@
-Remember to contact `megamaz#1020` if you have any questions
+Remember to contact `megamaz#1020` if you have any questions! I'll do my best to answer them.
