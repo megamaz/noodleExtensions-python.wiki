@@ -1,4 +1,6 @@
 - [Home](Home)
 - [Installation](Installation)
+# Classes
 - [NoodleExtensions](NoodleExtensions)
-  - [Note](Note)
+- [Note](Note)
+- [Obstacle](Obstacle)
