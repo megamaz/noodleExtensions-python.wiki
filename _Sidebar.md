@@ -1,10 +1,11 @@
 If it doesn't link, it's a WIP. If you want to read it anywyas, Check the `pages` above.
 - [Home](Home)
 - [Installation](Installation)
-# Data Containers
+# Objects
 - [Note](Note)
 - [Obstacle](Obstacle)
-- AssignTrackAnimation
+# Events
+- AssignTrackAnimation[AssignTrackAnimation]
 - AssignPathAnimation
 - AssignTrackParent
 - AssignPlayerToTrack
