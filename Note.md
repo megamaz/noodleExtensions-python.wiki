@@ -18,7 +18,6 @@ note = NE.Note(
 # Functions
 - [`fromDict`](#fromdict)
 # Variables
-> Any changes made to any of these variables will not affect the note.
 - [`note`](#note)
 - [`_time`](#_time)
 - [`_lineIndex`](#_lineindex)
@@ -26,21 +25,29 @@ note = NE.Note(
 - [`_type`](#_type)
 - [`_cutDirection`](#_cutdirection)
 - [`_customData`](_#customdata)
-# Usage
 ### fromDict
-Create a new Note object from a Note data dictionary. `ClassMethod` - no instances are needed to use this.
-- **Parameters**: `data` (dict)
+Create a new Note object from a Note data dictionary.
+> `classmethod` fromDict
+- Parameters
+  - `data` (dict)
 ### note
-The note's `dict` data.
+The note's data
+> *dict* note
 ### _time
-The note's `_time` property. (Also accessible using `Note.note["_time"]`)
+The note's `_time` property.
+> *float* _time
 ### _lineIndex
-The note's `_lineIndex` property. (Also accessible using `Note.note["_lineIndex"]`)
+The note's `_lineIndex` property.
+> *int* _lineIndex
 ### _lineLayer
-The note's `_lineLayer` property. (Also accessible using `Note.note["_lineLayer"]`)
+The note's `_lineLayer` property.
+> *int* _lineLayer
 ### _type
-The note's `_type` property. (Also accessible using `Note.note["_type"]`)
+The note's `_type` property.
+> *int* _type
 ### _cutDirection
-The note's `_cutDirection` property. (Also accessible using `Note.note["_cutDirection"]`)
+The note's `_cutDirection` property.
+> *int* _cutDirection
 ### _customData
-The note's `_customData` property. (Also accessible using `Note.note["_customData"]`)
+The note's `_customData` property.
+> *dict* _customData
