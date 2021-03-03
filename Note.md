@@ -32,22 +32,22 @@ Create a new Note object from a Note data dictionary.
   - `data` (dict)
 ### note
 The note's data
-> *dict* note
+> `dict` note
 ### _time
-The note's `_time` property.
-> *float* _time
+The beat at which the note can be found
+> `float` _time
 ### _lineIndex
-The note's `_lineIndex` property.
-> *int* _lineIndex
+The left/right position of the note
+> `int` _lineIndex
 ### _lineLayer
-The note's `_lineLayer` property.
-> *int* _lineLayer
+The up/down position of the note
+> `int` _lineLayer
 ### _type
-The note's `_type` property.
-> *int* _type
+The note type
+> `int` _type
 ### _cutDirection
-The note's `_cutDirection` property.
-> *int* _cutDirection
+The cut direction of the note
+> `int` _cutDirection
 ### _customData
 The note's `_customData` property.
-> *dict* _customData
+> `dict` _customData
