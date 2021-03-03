@@ -5,7 +5,7 @@ If it doesn't link, it's a WIP. If you want to read it anywyas, Check the `pages
 - [Note](Note)
 - [Obstacle](Obstacle)
 # Events
-- [AnimateTrac](AnimateTrack)
+- [AnimateTrack](AnimateTrack)
 - AssignPathAnimation
 - AssignTrackParent
 - AssignPlayerToTrack
