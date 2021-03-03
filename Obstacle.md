@@ -18,7 +18,6 @@ note = NE.Obstacle(
 # Functions
 - [`fromDict`](#fromdict)
 # Variables
-> Any changes made to any of these variables will not affect the note.
 - [`obstacle`](#note)
 - [`_time`](#_time)
 - [`_lineIndex`](#_lineindex)
@@ -26,23 +25,30 @@ note = NE.Obstacle(
 - [`_duration`](#_duration)
 - [`_width`](#_width)
 - [`_customData`](_#customdata)
-# Usage
-### fromDict
-Create a new Obstacle object from a Wall data dictionary. `ClassMethod` - no instances are needed to use this.
-- **Parameters**: `data` (dict)
-### obstacle
-The wall's `dict` data.
-### _time
-The beat at which the wall starts. (also accessible using `Obstacle.obstacle["_time"]`)
-### _lineIndex
-The left side of the wall. (also accessible using `Obstacle.obstacle["_lineIndex"]`)
-### _type
-The wall type. (also accessible using `Obstacle.obstacle["_type"]`)
-### _duration
-The amount of beats the wall lasts. (also accessible using `Obstacle.obstacle["_duration"]`)
-### _width
-> Width is only accessible through `Obstacle.obstacle["_width"]`)
-<!---->
+## fromDict
+Create a new Obstacle object from a Wall data dictionary.
+> `classmethod` fromDict
+- Parameters
+  - `data` (dict)
+## obstacle
+The wall's data.
+> `dict` obstacle
+## _time
+The beat at which the wall starts.
+> `float` _time
+## _lineIndex
+The left side of the wall.
+> `int` _lineIndex
+## _type
+The wall type.
+> `int` _type
+## _duration
+The amount of beats the wall lasts.
+> `float` _duration
+## _width
 How many tiles wide the wall is.
-### _customData
-The wall's customData as a `dict`. (also accessible using `Obstacle.obstacle["_customData"]`)
+> `int` _width\
+> The `_width` property is only accessible through `Obstacle.obstacle["_width"]`
+## _customData
+The wall's customData property.
+> `dict` _customData
