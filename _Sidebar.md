@@ -6,8 +6,8 @@ If it doesn't link, it's a WIP. If you want to read it anywyas, Check the `pages
 - [Obstacle](Obstacle)
 # Events
 - [AnimateTrack](AnimateTrack)
-- AssignPathAnimation
-- AssignTrackParent
+- [AssignPathAnimation](AssignPathAnimation)
+- [AssignTrackParent](AssignTrackParent)
 - AssignPlayerToTrack
 # NoodleExtensions Class
 - Class
