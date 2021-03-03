@@ -21,23 +21,23 @@ NE.AnimateTrack(
 - [`_track`](#_track)
 - [`_duration`](#_duration)
 - [`_properties`](#_properties)
-### fromDict
+## fromDict
 Creates a new `AnimateTrack` event from dict data.
-> *classmethod* fromdict
+> `classmethod` fromdict
 - Parameters
   - `data` (dict)
-### event
+## event
 The event in dict form
-> *dict* event
-### _time
+> `dict` event
+## _time
 The beat at which the event will happen
-> *float* _time
-### _track
+> `float` _time
+## _track
 The track that is being animated
-> *str* _track
-### _duration
+> `str` _track
+## _duration
 The duration of the event
-> *float* _duration
-### _properties
+> `float` _duration
+## _properties
 The properties that are being animated
-> *dict* _properties
+> `dict` _properties
