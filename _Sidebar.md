@@ -8,7 +8,7 @@ If it doesn't link, it's a WIP. If you want to read it anywyas, Check the `pages
 - [AnimateTrack](AnimateTrack)
 - [AssignPathAnimation](AssignPathAnimation)
 - [AssignTrackParent](AssignTrackParent)
-- AssignPlayerToTrack
+- [AssignPlayerToTrack](AssignPlayerToTrack)
 # NoodleExtensions Class
 - Class
 - updateDependencies
