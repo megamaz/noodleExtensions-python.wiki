@@ -8,11 +8,11 @@ NE.AssignPlayerToTrack(10, "ExampleTrack")
 ```
 To remove the player from the track, set the track to `None`
 # Functions
-- `fromDict`
+- [`fromDict`](#fromdict)
 # Variables
-- `event`
-- `_time`
-- `_track`
+- [`event`](#event)
+- [`_time`](#_time)
+- [`_track`](#_track)
 ## fromDict
 Creates a new AssignPlayerToTrack from a dict event
 > `classmethod` fromDict
