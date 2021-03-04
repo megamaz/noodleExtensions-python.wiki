@@ -47,8 +47,7 @@ The amount of beats the wall lasts.
 > `float` _duration
 ## _width
 How many tiles wide the wall is.
-> `int` _width\
-> The `_width` property is only accessible through `Obstacle.obstacle["_width"]`
+> `int` _width
 ## _customData
 The wall's customData property.
 > `dict` _customData
