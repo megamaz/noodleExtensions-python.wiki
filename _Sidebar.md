@@ -10,7 +10,7 @@ If it doesn't link, it's a WIP. If you want to read it anywyas, Check the `pages
 - [AssignTrackParent](AssignTrackParent)
 - [AssignPlayerToTrack](AssignPlayerToTrack)
 # NoodleExtensions Class
-- Class
+- [Class](NoodleExtensionsMainClassPage)
 - updateDependencies
 - getNote
 - getWall
