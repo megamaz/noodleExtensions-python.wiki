@@ -9,17 +9,7 @@ If it doesn't link, it's a WIP. If you want to read it anywyas, Check the `pages
 - [AssignPathAnimation](AssignPathAnimation)
 - [AssignTrackParent](AssignTrackParent)
 - [AssignPlayerToTrack](AssignPlayerToTrack)
-# NoodleExtensions Class
-- [Class](NoodleExtensionsMainClassPage)
-- updateDependencies
-- getNote
-- getWall
-- editNote
-- editWall
-- animateTrack
-- assignPathAnimation
-- assignTrackParent
-- assignPlayerToTrack
+# [NoodleExtensions Class](NoodleExtensionsMainClassPage)
 # Tutorials
 - Basic File Setup
 - Assign Track to Object
