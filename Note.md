@@ -5,11 +5,11 @@ This is the Note class. It is a simple data container for note objects.
 import noodleExtensions as NE
 
 note = NE.Note(
-    beat=1, # the beat of the note
-    index=1, # The left/right position of the note
-    layer=0, # the up/down position of the note
-    type=0, # the note type
-    cutDirection=0, # The cut direction of the note
+    _time=1, # the beat of the note
+    _lineIndex=1, # The left/right position of the note
+    _lineLayer=0, # the up/down position of the note
+    _type=0, # the note type
+    _cutDirection=0, # The cut direction of the note
     # you can insert custom data as [property]=[data]
     _track="NoteTrack",
     _fake=False
