@@ -5,11 +5,11 @@ This is the Obstacle class. It is a simple data container for Wall objects.
 import noodleExtensions as NE
 
 note = NE.Obstacle(
-    beat=1, # the start beat of the wall
-    index=1, # The left side of the wall
-    type=0, # Crouch/Height wall
-    duration=10, # how many beats the wall lasts
-    width=0, # How many tiles wide the wall is
+    _time=1, # the start beat of the wall
+    _lineIndex=1, # The left side of the wall
+    _type=0, # Crouch/Height wall
+    _duration=10, # how many beats the wall lasts
+    _width=0, # How many tiles wide the wall is
     # you can insert custom data as [property]=[data]
     _track="WallTrack",
     _fake=True # this will not kill the player if they stand inside of it
