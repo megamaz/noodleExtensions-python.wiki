@@ -10,10 +10,3 @@ If it doesn't link, it's a WIP. If you want to read it anywyas, Check the `pages
 - [AssignTrackParent](AssignTrackParent)
 - [AssignPlayerToTrack](AssignPlayerToTrack)
 # [NoodleExtensions Class](NoodleExtensionsMainClassPage)
-# Tutorials
-- Basic File Setup
-- Assign Track to Object
-- Animate a Track
-- Put Track on Multiple Notes
-<!---->
-If you'd like to see something more in detail let me know!
